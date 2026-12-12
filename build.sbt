@@ -1,7 +1,7 @@
 import Dependencies._
 
-ThisBuild / scalaVersion     := "3.9.0"
-ThisBuild / version          := "0.1.0-SNAPSHOT"
+ThisBuild / scalaVersion      := "3.9.0"
+ThisBuild / version           := "0.1.0-SNAPSHOT"
 ThisBuild / semanticdbEnabled := true
 
 ThisBuild / scalacOptions := Seq(
@@ -11,8 +11,6 @@ ThisBuild / scalacOptions := Seq(
   "-deprecation",
   "-feature",
   "-unchecked",
-  "-source:3.3",
-  "-java-output-version:17",
   "-Werror",
   "-Wvalue-discard",
   "-Wnonunit-statement",
@@ -25,6 +23,6 @@ Global / onChangedBuildSource := ReloadOnSourceChanges
 
 lazy val root = (project in file("."))
   .settings(
-    name := "pgdog-playground",
+    name                := "pgdog-playground",
     libraryDependencies += munit % Test
   )
